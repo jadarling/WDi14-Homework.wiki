@@ -14,7 +14,7 @@ I didn't get the whole thing working, but have got significant portions working 
 
 In terms of time, I probably spent about 15 - 20 hours over the weekend on various bits of homework.  Quite a lot of that was consolidating concepts and how to apply them, as well as getting the brain to think in a much more logical manner than it is used to!
 
-Overall, I'm very proud (!!!!) of my work.  This is so new to me, and I was so unsure whether I could do it at all, that I'm happy to be making progress. 
+Overall, I'm very proud (!!!!) of my work.  This is so new to me, and I was so unsure whether I could do it at all, that I'm happy to be making progress. I will keep working on this code to see if I can get it to work fully. 
 
 
 
